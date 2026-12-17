@@ -1,0 +1,9 @@
+﻿# private / working folders (not part of the live site)
+dev/
+notes/
+source/
+.claude/
+.impeccable/
+.playwright-mcp/
+.vercel/
+.env*
